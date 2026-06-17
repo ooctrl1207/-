@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "career_progress": {
+    "highest_level": 1,
+    "completed_levels": []
+  },
+  "best_scores": {},
+  "achievements": {},
+  "stats": {
+    "total_score": 0,
+    "total_correct": 0,
+    "total_wrong": 0,
+    "total_bombs": 0,
+    "total_games": 0,
+    "highest_combo": 0,
+    "highest_score": 0,
+    "best_rating": "",
+    "frenzy_best_score": 0,
+    "frenzy_best_time": 0,
+    "frenzy_games": 0,
+    "formation_corrections": 0,
+    "backpack_cup_corrections": 0,
+    "scenes_played": {}
+  },
+  "settings": {
+    "music_volume": 0.7,
+    "sfx_volume": 1.0,
+    "fullscreen": false
+  }
+}

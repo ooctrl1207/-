@@ -1,0 +1,36 @@
+{
+  "scoring": {
+    "correct_base": 100,
+    "correct_formation": 150,
+    "bonus_extra": 50,
+    "wrong_penalty": -50,
+    "miss_penalty": 0,
+    "empty_click_cost": 0,
+    "combo_threshold": 5,
+    "combo_bonus": 50,
+    "bomb_penalties": {
+      "senior_leader": -300,
+      "old_squad_leader": -250,
+      "dog_leader": -200,
+      "hajimi": -150,
+      "cleaner": -150
+    },
+    "rating_thresholds": {
+      "S": 0.95,
+      "A": 0.85,
+      "B": 0.70,
+      "C": 0.55,
+      "D": 0.40,
+      "E": 0.25
+    },
+    "rating_comments": {
+      "S": "无冕之王！但记得退伍时提前一天走",
+      "A": "你就是纠察界冉冉升起的新星！",
+      "B": "眼神不错，手速还可以再练。",
+      "C": "基本完成任务，但漏网之鱼有点多。",
+      "D": "今天的纠察压力确实不小。",
+      "E": "班长沉默了，但还愿意再给你一次机会。",
+      "F": "别纠了，先把条令背熟。"
+    }
+  }
+}

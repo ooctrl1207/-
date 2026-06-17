@@ -1,0 +1,23 @@
+{
+  "window": {
+    "width": 1280,
+    "height": 720,
+    "fullscreen": false,
+    "title": "纠察模拟器 - Inspector Simulator"
+  },
+  "gameplay": {
+    "game_area_ratio": 0.833,
+    "info_panel_ratio": 0.167,
+    "fps": 60
+  },
+  "audio": {
+    "music_volume": 0.7,
+    "sfx_volume": 1.0,
+    "muted": false
+  },
+  "debug": {
+    "show_hitboxes": false,
+    "show_fps": false,
+    "skip_loading": false
+  }
+}

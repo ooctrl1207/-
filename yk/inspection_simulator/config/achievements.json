@@ -1,0 +1,68 @@
+{
+  "achievements": [
+    {
+      "id": "old_squad_leader",
+      "name": "亲切的问候",
+      "description": "你成功收获了一次来自老班长的亲切问候。",
+      "hint": "误纠六期老班长 1 次",
+      "icon_color": [180, 60, 40],
+      "condition": {"stat": "total_bombs", "op": "gte", "value": 1}
+    },
+    {
+      "id": "senior_leader",
+      "name": "什么叫你把肩上带麦穗的纠了？",
+      "description": "有些肩章，真的不能乱点。",
+      "hint": "误纠大首长/少将 1 次",
+      "icon_color": [200, 170, 40],
+      "condition": {"stat": "total_bombs", "op": "gte", "value": 1}
+    },
+    {
+      "id": "dog_leader",
+      "name": "人畜不分",
+      "description": "纠察的眼神，需要重新校准。",
+      "hint": "点击路过的狗班长 1 次",
+      "icon_color": [180, 140, 80],
+      "condition": {"stat": "total_bombs", "op": "gte", "value": 1}
+    },
+    {
+      "id": "s_rank",
+      "name": "纠察之王",
+      "description": "无冕之王，正式登上荣誉墙。",
+      "hint": "首次在任意正常关卡获得S级评价",
+      "icon_color": [255, 200, 50],
+      "condition": {"stat": "best_rating", "op": "eq", "value": "S"}
+    },
+    {
+      "id": "combo_20",
+      "name": "火眼金睛",
+      "description": "没有一个违规能逃过你的眼睛。",
+      "hint": "单局连续正确点击 20 次",
+      "icon_color": [255, 100, 50],
+      "condition": {"game_stat": "combo", "op": "gte", "value": 20}
+    },
+    {
+      "id": "formation_50",
+      "name": "队列克星",
+      "description": "两人成列，三人成路，记牢了。",
+      "hint": "累计纠治 50 次队列问题",
+      "icon_color": [60, 120, 200],
+      "condition": {"stat": "formation_corrections", "op": "gte", "value": 50}
+    },
+    {
+      "id": "backpack_cup_30",
+      "name": "包上别放杯",
+      "description": "水杯有水杯该待的地方。",
+      "hint": "累计纠治 30 次书包水杯问题",
+      "icon_color": [80, 180, 200],
+      "condition": {"stat": "backpack_cup_corrections", "op": "gte", "value": 30}
+    },
+    {
+      "id": "frenzy_first",
+      "name": "狂暴初体验",
+      "description": "欢迎来到真正的人流高峰。",
+      "hint": "首次进入狂暴模式并完成一局",
+      "icon_color": [200, 80, 200],
+      "condition": {"stat": "frenzy_games", "op": "gte", "value": 1}
+    }
+  ]
+}

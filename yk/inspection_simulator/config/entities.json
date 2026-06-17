@@ -1,0 +1,148 @@
+{
+  "person_types": [
+    {
+      "type": "normal_student",
+      "name": "正常学员",
+      "short_label": "学员",
+      "violation": false,
+      "violation_type": "",
+      "speed": [100, 150],
+      "placeholder_color": [80, 120, 80],
+      "image": "characters/normal_student.png"
+    },
+    {
+      "type": "backpack_normal",
+      "name": "背包(正常)",
+      "short_label": "背包",
+      "violation": false,
+      "violation_type": "",
+      "speed": [90, 140],
+      "placeholder_color": [85, 115, 75],
+      "image": "characters/backpack_normal.png"
+    },
+    {
+      "type": "left_hand_bag",
+      "name": "左手提包(正常)",
+      "short_label": "左提包",
+      "violation": false,
+      "violation_type": "",
+      "speed": [95, 145],
+      "placeholder_color": [90, 125, 85],
+      "image": "characters/left_hand_bag.png"
+    },
+    {
+      "type": "long_hair",
+      "name": "头发过长",
+      "short_label": "长发",
+      "violation": true,
+      "violation_type": "long_hair",
+      "speed": [100, 150],
+      "placeholder_color": [80, 90, 100],
+      "image": "characters/long_hair.png"
+    },
+    {
+      "type": "right_hand_bag",
+      "name": "右手提包",
+      "short_label": "右提包",
+      "violation": true,
+      "violation_type": "right_hand_bag",
+      "speed": [100, 150],
+      "placeholder_color": [90, 80, 80],
+      "image": "characters/right_hand_bag.png"
+    },
+    {
+      "type": "backpack_cup",
+      "name": "书包放水杯",
+      "short_label": "包+杯",
+      "violation": true,
+      "violation_type": "backpack_cup",
+      "speed": [95, 140],
+      "placeholder_color": [85, 100, 120],
+      "image": "characters/backpack_cup.png"
+    },
+    {
+      "type": "rank_missing",
+      "name": "军衔掉落",
+      "short_label": "无衔",
+      "violation": true,
+      "violation_type": "rank_missing",
+      "speed": [100, 155],
+      "placeholder_color": [100, 85, 85],
+      "image": "characters/rank_missing.png"
+    },
+    {
+      "type": "bicycle",
+      "name": "禁骑时间骑车",
+      "short_label": "骑车",
+      "violation": true,
+      "violation_type": "bicycle",
+      "speed": [160, 220],
+      "placeholder_color": [110, 110, 90],
+      "image": "characters/bicycle.png"
+    }
+  ],
+  "bomb_types": [
+    {
+      "type": "senior_leader",
+      "name": "大首长/少将",
+      "short_label": "首长",
+      "placeholder_color": [200, 170, 40],
+      "penalty": -300,
+      "image": "characters/senior_leader.png"
+    },
+    {
+      "type": "old_squad_leader",
+      "name": "六期老班长",
+      "short_label": "老班长",
+      "placeholder_color": [180, 60, 40],
+      "penalty": -250,
+      "image": "characters/old_squad_leader.png"
+    },
+    {
+      "type": "dog_leader",
+      "name": "路过的狗班长",
+      "short_label": "狗班长",
+      "placeholder_color": [180, 140, 80],
+      "penalty": -200,
+      "image": "characters/dog_leader.png"
+    },
+    {
+      "type": "hajimi",
+      "name": "路过的哈吉米",
+      "short_label": "哈吉米",
+      "placeholder_color": [255, 180, 100],
+      "penalty": -150,
+      "image": "characters/hajimi.png"
+    },
+    {
+      "type": "cleaner",
+      "name": "环卫工人",
+      "short_label": "环卫",
+      "placeholder_color": [80, 160, 80],
+      "penalty": -150,
+      "image": "characters/cleaner.png"
+    }
+  ],
+  "formation_types": [
+    {
+      "type": "single",
+      "name": "单人",
+      "member_count": 1
+    },
+    {
+      "type": "two_column",
+      "name": "两人成列",
+      "member_count": 2
+    },
+    {
+      "type": "three_row",
+      "name": "三人成路",
+      "member_count": 3
+    },
+    {
+      "type": "squad",
+      "name": "四人及以上队列",
+      "member_count": 4
+    }
+  ]
+}
